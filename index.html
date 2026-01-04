@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Hero Image</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 700px;
+    background: #f0f2f5;
+  }
+  .hero-container {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+  }
+  .mockup-browser, .mockup-phone {
+    background: #fff;
+    border: 2px solid #ddd;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    position: relative;
+    padding: 20px;
+  }
+  .mockup-browser {
+    width: 500px;
+    height: 350px;
+  }
+  .mockup-phone {
+    width: 150px;
+    height: 300px;
+  }
+  .browser-header {
+    height: 25px;
+    background: #eee;
+    border-radius: 12px 12px 0 0;
+    display: flex;
+    align-items: center;
+    padding-left: 10px;
+    gap: 6px;
+  }
+  .circle {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: #ff5f56;
+  }
+  .circle:nth-child(2) { background: #ffbd2e; }
+  .circle:nth-child(3) { background: #27c93f; }
+
+  .hero-text {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  .hero-text h1 {
+    font-size: 36px;
+    margin: 10px 0;
+  }
+  .hero-text p {
+    font-size: 20px;
+    color: #555;
+  }
+  .cta-button {
+    display: block;
+    margin: 10px auto;
+    padding: 12px 30px;
+    font-size: 18px;
+    background-color: #ff4d4f;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+</style>
+</head>
+<body>
+  <div class="hero-container">
+    <div class="mockup-browser">
+      <div class="browser-header">
+        <div class="circle"></div>
+        <div class="circle"></div>
+        <div class="circle"></div>
+      </div>
+      <div class="hero-text">
+        <h1>High-Converting Landing Pages</h1>
+        <p>For Professionals & Agencies</p>
+      </div>
+      <button class="cta-button">Request a Demo</button>
+    </div>
+    <div class="mockup-phone">
+      <div class="hero-text">
+        <h1>Landing Page</h1>
+        <p>Optimized for mobile</p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
